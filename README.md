@@ -10,6 +10,7 @@ Página de lançamento do novo uniforme da **Fúria E-Sports**, equipe de esport
 - Destaque da jersey: frente oficial, verso da peça e mockup editorial
 - Lookbook oficial do lançamento
 - Animações de entrada ao rolar a página (`IntersectionObserver`) e transições automáticas
+- Imagens otimizadas: de cerca de 6 MB para 650 KB
 
 ## Tecnologias
 
@@ -27,5 +28,5 @@ Depois, abra o `index.html` no navegador.
 
 ## Autor
 
-**Lucas da Costa Ferreira**, diretor de marketing da Atlética Fúria XV de Março
+**Lucas da Costa Ferreira**, diretor de marketing da Atlética Fúria XV de Março de 2025 a maio de 2026
 [Portfólio](https://lucacoxta.github.io) · [LinkedIn](https://www.linkedin.com/in/lucasdacostaferreira/)

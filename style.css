@@ -165,7 +165,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: url("images/Tecido.jpeg") center center / cover no-repeat;
+    background: url("images/tecido.jpg") center center / cover no-repeat;
     transform: scale(1.06);
     filter: blur(6px);
     opacity: 0.42;

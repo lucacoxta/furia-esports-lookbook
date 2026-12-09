@@ -20,7 +20,7 @@ Página de lançamento do novo uniforme da **Fúria E-Sports**, equipe de esport
 ## Como rodar
 
 ```bash
-git clone https://github.com/lucacoxta/Furia-e-sports.git
+git clone https://github.com/lucacoxta/furia-esports-lookbook.git
 ```
 
 Depois, abra o `index.html` no navegador.
